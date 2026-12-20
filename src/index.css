@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff7e8;
+}
+
+::selection {
+  background: #fed7aa;
+  color: #431407;
+}
