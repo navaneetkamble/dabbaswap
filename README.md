@@ -4,6 +4,14 @@
 
 🌐 **Live demo:** https://navaneetkamble.github.io/dabbaswap/
 
+## Demo reel
+
+
+
+https://github.com/user-attachments/assets/6d1793b5-400d-4707-be9a-3868a174860f
+
+
+
 DabbaSwap is a web application for hostel and PG students who regularly have extra food — home food packed by family, an untouched paid mess meal, bakery leftovers, or sweets from home — while another student nearby is skipping a meal.
 
 Instead of another AI chatbot, expense tracker, or to-do list, DabbaSwap solves a small, real, everyday campus problem: **food that already exists should find a person before it finds a dustbin.**
